@@ -65,19 +65,25 @@
       </section>
 
       <section id="projects" class="projects-section">
-        <h2>Featured builds.</h2>
+        <h2>Featured builds. <span class="tower" aria-hidden="true"><i></i><i></i><i></i></span></h2>
         <div class="build-grid">
           <article class="build-card">
             <div class="build-art"><img src="assets/cubes-project-1.svg" alt=""></div>
-            <div class="build-copy"><h3>Smart attendance bot</h3><span>Robotics club</span><p>A line-follower that became a classroom check-in robot.</p></div>
+            <div class="build-copy"><h3>Smart attendance bot</h3><span>Robotics club</span><p>A line-follower that became a classroom check-in robot.</p>
+              <button class="idea" aria-haspopup="dialog">Try a mini project →</button>
+            </div>
           </article>
           <article class="build-card">
             <div class="build-art"><img src="assets/cubes-project-2.svg" alt=""></div>
-            <div class="build-copy"><h3>RAG study assistant</h3><span>RAG-A-THON</span><p>Ask questions over course notes and get cited answers.</p></div>
+            <div class="build-copy"><h3>RAG study assistant</h3><span>RAG-A-THON</span><p>Ask questions over course notes and get cited answers.</p>
+              <button class="idea" aria-haspopup="dialog">Try a mini project →</button>
+            </div>
           </article>
           <article class="build-card">
             <div class="build-art"><img src="assets/cubes-project-3.svg" alt=""></div>
-            <div class="build-copy"><h3>Open-source CLI tool</h3><span>Open Source club</span><p>A small developer tool with its first merged pull requests.</p></div>
+            <div class="build-copy"><h3>Open-source CLI tool</h3><span>Open Source club</span><p>A small developer tool with its first merged pull requests.</p>
+              <button class="idea" aria-haspopup="dialog">Try a mini project →</button>
+            </div>
           </article>
         </div>
       </section>
@@ -138,5 +144,12 @@
       <a href="https://www.bosscoderacademy.com/school-of-technology" target="_blank" rel="noopener noreferrer">Bosscoder School of Technology, S-VYASA</a>
     </div>
   </footer>
+  <dialog id="popup" aria-labelledby="title">
+    <h3 id="title"></h3>
+    <p id="task"></p>
+    <form method="dialog"><button class="idea">Close</button></form>
+  </dialog>
+  <script src="script.js"></script>
 </body>
 </html>
+

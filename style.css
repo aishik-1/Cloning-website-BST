@@ -290,3 +290,52 @@ footer { margin-top: 2.2vw; background: #0c0d14; color: #c0cce7; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+.tower {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.06em;
+  vertical-align: middle;
+}
+.tower i {
+  width: 0.8em;
+  height: 0.2em;
+  border-radius: 0.05em;
+  background: var(--blue);
+}
+.tower i:first-child { width: 0.4em; background: #94bdff; }
+.tower i:nth-child(2) { width: 0.6em; background: #508fff; }
+.idea {
+  margin-top: 14px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 24px;
+  background: #105bcd;
+  color: white;
+  font: 700 14px Manrope, sans-serif;
+  cursor: pointer;
+}
+.idea:hover { background: var(--navy); }
+#popup {
+  margin: auto;
+  width: min(90%, 380px);
+  padding: 26px;
+  border: none;
+  border-radius: 22px;
+  color: var(--navy);
+}
+#popup::backdrop { background: rgba(9, 24, 65, 0.48); }
+#popup h3 { font-size: 22px; }
+#popup p { margin-top: 12px; font-size: 16px; line-height: 1.55; }
+@media (prefers-reduced-motion: no-preference) {
+  .build-card { transition: transform 0.2s; }
+  .build-card:hover { transform: translateY(-5px); }
+  .tower i { animation: stack 0.45s backwards; }
+  .tower i:first-child { animation-delay: 0.3s; }
+  .tower i:nth-child(2) { animation-delay: 0.15s; }
+  @keyframes stack {
+    from { opacity: 0; transform: translateY(-12px); }
+  }
+}
+
