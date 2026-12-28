@@ -24,7 +24,7 @@ html { scroll-behavior: smooth; }
 body {
   margin: 0;
   padding: 2.2vw;
-  background: var(--blue);
+  background: #ffffff;
   color: var(--navy);
   font-family: Manrope, Arial, sans-serif;
   font-weight: 400;
@@ -233,7 +233,7 @@ th:nth-child(2) { width: 49%; }
 .faq-section summary::after { content: "+"; color: var(--blue); float: right; }
 .faq-section details[open] summary::after { content: "−"; }
 .faq-section details p { font-size: 1.08vw; margin-top: 1.4vw; line-height: 1.55; }
-footer { margin-top: 2.2vw; background: #0c0d14; color: #c0cce7; }
+footer { margin-top: 2.2vw; background: #ffffff; color: #0f2268; }
 .footer-inner {
   min-height: 9.8vw;
   margin: 0 8.3vw;
